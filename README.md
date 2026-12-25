@@ -100,6 +100,7 @@ Awesome List of resources on Agile Software Development.
 - [Mike Cohn's Blog at Mountain Goat Software](https://www.mountaingoatsoftware.com/blog)
 - [Resources Archive - SolutionsIQ](https://www.solutionsiq.com/resource)
 - [Blog – Gamestorming](http://gamestorming.com/blog)
+- [ProjectManagementSoftware.app](https://projectmanagementsoftware.app/) - Independent directory comparing 30 commercial and open-source project management apps (Linear, Jira, Asana, Plane, OpenProject) with 18 comparisons and an interactive app finder.
 
 
 ## Contribute Your Favourites
